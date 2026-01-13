@@ -1,0 +1,8 @@
+{
+  "name": "Aura: Personal AI Companion",
+  "description": "A sophisticated personal AI assistant that remembers your conversations, handles image generation/editing with Nano Banana models, and manages scheduled updates or email drafts.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
